@@ -8,17 +8,19 @@ body {
     overflow: hidden;
     font-family: 'Poppins', sans-serif;
     color: #ffffff;
-    background-color: #0f172a;
+    /* El fondo del body ya no importa tanto porque Three.js lo cubre, pero lo dejamos oscuro por defecto */
+    background-color: #0f172a; 
 }
 
-/* Pantalla de carga */
+/* Pantalla de carga - NUEVO: Fondo blanco y texto oscuro */
 #loader-wrapper {
     position: fixed;
     top: 0;
     left: 0;
     width: 100%;
     height: 100%;
-    background: #0f172a;
+    background: #ffffff; /* Fondo claro para la carga */
+    color: #333333;      /* Texto oscuro para que resalte */
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -45,6 +47,7 @@ body {
 }
 
 /* Efecto Cristal (Glassmorphism) para Navbar y Footer */
+/* Como las barras tienen un fondo oscuro translúcido, el texto blanco se seguirá viendo perfecto sobre ellas */
 .glass-panel {
     background: var(--glass-bg);
     backdrop-filter: blur(12px);

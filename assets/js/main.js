@@ -6,7 +6,7 @@ import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 // 1. Escena
 const container = document.getElementById('canvas-container');
 const scene = new THREE.Scene();
-scene.background = new THREE.Color(0x0f172a); 
+scene.background = new THREE.Color(0x54A2FF); 
 scene.fog = new THREE.FogExp2(0x0f172a, 0.015);
 
 // 2. Cámara (Posicionada en el centro, a 1.6m de altura)
