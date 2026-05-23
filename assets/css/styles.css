@@ -1,0 +1,103 @@
+:root {
+    --glass-bg: rgba(15, 23, 42, 0.65);
+    --glass-border: rgba(255, 255, 255, 0.1);
+}
+
+body {
+    margin: 0;
+    overflow: hidden;
+    font-family: 'Poppins', sans-serif;
+    color: #ffffff;
+    background-color: #0f172a;
+}
+
+/* Pantalla de carga */
+#loader-wrapper {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #0f172a;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    transition: opacity 0.8s ease;
+}
+
+.spinner-border {
+    color: #3b82f6;
+    width: 3rem;
+    height: 3rem;
+    margin-bottom: 1rem;
+}
+
+/* Contenedor del canvas a pantalla completa */
+#canvas-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 1;
+}
+
+/* Efecto Cristal (Glassmorphism) para Navbar y Footer */
+.glass-panel {
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--glass-border);
+    position: absolute;
+    top: 0;
+    width: 100%;
+    z-index: 10;
+}
+
+.glass-footer {
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-top: 1px solid var(--glass-border);
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    z-index: 10;
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #ffffff !important;
+}
+
+.nav-badge {
+    background: linear-gradient(45deg, #3b82f6, #8b5cf6);
+    padding: 0.4em 1em;
+    border-radius: 50rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+.developer-info {
+    font-size: 0.85rem;
+    color: #cbd5e1;
+    margin: 0;
+}
+
+.developer-name {
+    color: #60a5fa;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* Elevación del botón de VR */
+#VRButton {
+    bottom: 90px !important;
+    border-radius: 8px !important;
+    font-family: 'Poppins', sans-serif !important;
+}
